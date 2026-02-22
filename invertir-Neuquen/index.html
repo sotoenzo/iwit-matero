@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tienda Matera</title>
+<link rel="stylesheet" href="style.css">
+<script src="java.js"></script>
+</head>
+
+<body>
+
+  <div class="contenedor">
+<!-- HEADER -->
+<header>
+  <h1>IWIT Matero</h1>
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#productos">Productos</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+  <div class="cart-icon" onclick="toggleCart()">🛒 <span id="contador">0</span></div>
+</header>
+
+<!-- INICIO -->
+<section id="inicio" class="inicio">
+  <h2>Todo para tu mate</h2>
+  <p>Mates, termos, yerba y combos listos para llevar</p>
+</section>
+
+<!-- PRODUCTOS -->
+<section id="productos" class="productos">
+
+<h2>Productos</h2>
+
+<div class="grid">
+
+
+<!-- Termo 1L -->
+<div class="card">
+  <img src="img/termo-celeste 1.0L.webp" alt="Termo termo-celeste">
+  <h3>Termo 1.0L + Mate</h3>
+  <p>$35.000</p>
+  <button onclick="agregar('Termo 1.0L y Mate')">Agregar</button>
+</div>
+
+<!-- Termo 1.2L -->
+<div class="card">
+    <img src="img/termo 1.2L bronce.webp" alt="Termo Bronce">
+  <h3>Termo 1.2L + Mate</h3>
+  <p>$40.000</p>
+  <button onclick="agregar('Termo 1.2L')">Agregar</button>
+</div>
+
+<!-- Yerba -->
+<div class="card">
+    <img src="img/Rei-tradicional-kg-1.webp" alt="Yerba Rei verde">
+  <h3>Yerba</h3>
+  <p>$9.000</p>
+  <button onclick="agregar('Yerba')">Agregar</button>
+</div>
+
+<!-- Combo -->
+<div class="card combo">
+  <img src="img/combooo.jpg" alt="Combo Matero">
+  <h3>Combo Matero</h3>
+  <p>Mate + Termo + Yerba</p>
+  <p>$52.000</p>
+  <button onclick="agregar('Combo Matero')">Agregar</button>
+</div>
+
+</div>
+</section>
+
+<section class="ubicacion">
+  <div class="ubicacion-contenedor">
+
+    <div class="ubicacion-info">
+      <h2>¿Dónde estamos?</h2>
+
+      <p class="direccion">📍 Neuquén Capital, Argentina</p>
+
+      <p>Sobre IWIT Matero
+
+En IWIT Matero nos dedicamos a ofrecer productos materos de calidad para el día a día. Seleccionamos mates, termos y yerba que realmente usamos y recomendamos, buscando siempre buen precio y durabilidad.
+Trabajamos con stock real, atención directa y compras simples. Podés pedir productos por separado o elegir nuestros combos materos pensados para que tengas todo listo desde el primer mate.
+Nos enfocamos en brindar una experiencia clara, rápida y confiable, respondiendo consultas y coordinando entregas de forma personalizada.
+Tu compra es segura, el contacto es directo y nuestro objetivo es que vuelvas a elegirnos.</p>
+      <a href="https://maps.app.goo.gl/sTosage1f2RKCW7h9" target="_blank" class="btn-mapa">Ver en Google Maps </a>
+    </div>
+
+    <div class="ubicacion-mapa">
+      <iframe
+        src="https://maps.app.goo.gl/sTosage1f2RKCW7h9" loading="lazy">
+      </iframe>
+    </div>
+
+  </div>
+</section>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<!-- CONTACTO -->
+<section id="contacto" class="contacto">
+<h2>Contacto</h2>
+<p>Escribinos por WhatsApp para comprar</p>
+<button onclick="enviarWhatsApp()">Enviar pedido</button>
+</section>
+
+<!-- CARRITO -->
+<div class="carrito" id="carrito">
+<h3>Tu carrito</h3>
+<ul id="lista"></ul>
+<button onclick="enviarWhatsApp()">Enviar por WhatsApp</button>
+</div>
+
+</div>
+
+</body>
+</html>
